@@ -1,0 +1,2 @@
+Welcome to the An-original-GenLayer-Intelligent-Contract-with-documentation-and-tests wiki!
+Welcome to Original GenLayer. Project Overview. This project aims to develop an original GenLayer intelligent contract. Goals. Design a useful intelligent contract. Explain its logic clearly. Add tests and verification documentation. Development status. This project is under development. The contract code and tests still need to be added and verified. Transparency. No deployment or test results are claimed
